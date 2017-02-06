@@ -32,9 +32,11 @@ Make sure that your current working directory in Matlab is the one where you sav
 
 You should see a new figure window with the responses of all model variables, `Y`, `C`, `K`, `A`, and `r`, to a 10% shock in `ea`. 
 
-![M-File](https://github.com/IRIS-Solutions-Team/Tutorial-Five-Minute-Introduction/blob/master/Screen-Shot-Charts.png)
+![Charts](https://github.com/IRIS-Solutions-Team/Tutorial-Five-Minute-Introduction/blob/master/Screen-Shot-Charts.png)
 
 Also, there is a few things printed in the commmand window.
+
+![Command Window](https://github.com/IRIS-Solutions-Team/Tutorial-Five-Minute-Introduction/blob/master/Screen-Shot-Command-Window.png)
 
 ### How Des It Work?
 
