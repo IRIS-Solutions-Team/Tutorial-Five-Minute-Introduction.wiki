@@ -6,7 +6,7 @@ You need to have the [download IRIS Toolbox installed] before you start this int
 
 ### The Model File
 
-In the Matlab editor, open a new file, and type in the model (pay attention to using *curly braces* for time subscripts in the model file):
+In the Matlab editor, open a new file, and type in the model file as below. Make sure to use *curly braces* for time subscripts in the model file.
 
 ![Model File](https://github.com/IRIS-Solutions-Team/Tutorial-Five-Minute-Introduction/blob/master/Screen-Shot-Model.png)
 
