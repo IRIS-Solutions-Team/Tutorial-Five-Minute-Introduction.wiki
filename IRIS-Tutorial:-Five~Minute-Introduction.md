@@ -50,4 +50,4 @@ Of course, you can write more than one m-file to accomplish whatever you need to
 
 ### Get the Files
 
-You can download and if you're too lazy to type them up.
+You can [download all files](https://github.com/IRIS-Solutions-Team/Tutorial-Five-Minute-Introduction/archive/master.zip) if you're too lazy to type them up.
